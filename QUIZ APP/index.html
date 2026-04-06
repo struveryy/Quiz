@@ -1,0 +1,44 @@
+<!--
+Project: Interactive Quiz Application
+Name: Your Name
+Roll No: Your Roll No
+Date:
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🧠 Interactive Quiz</h1>
+</header>
+
+<section class="quiz-container">
+
+    <div class="top-bar">
+        <span id="progress">Question 1 of 5</span>
+        <span id="timer">10s</span>
+    </div>
+
+    <h2 id="question">Question text</h2>
+
+    <div id="options"></div>
+
+    <button id="next-btn">Next</button>
+
+</section>
+
+<section id="result-container" class="hidden">
+    <h2>Quiz Completed 🎉</h2>
+    <p>Your Score: <span id="score"></span></p>
+    <button onclick="restartQuiz()">Restart Quiz</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
